@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I Want to Own My Purchases</title>
+<style>
+:root{
+  --bg:#17191d;
+  --panel:#22252b;
+  --text:#f2f2f2;
+  --muted:#b9bec8;
+  --accent:#6fa8ff;
+  --border:#343943;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+nav{
+  position:sticky;
+  top:0;
+  background:#111318;
+  border-bottom:1px solid var(--border);
+  padding:12px 20px;
+  z-index:10;
+}
+nav .nav-inner{
+  max-width:1000px;
+  margin:0 auto;
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap;
+}
+nav a{
+  color:var(--muted);
+  text-decoration:none;
+  font-size:.9rem;
+}
+nav a:hover{color:var(--accent)}
+header{
+  max-width:1000px;
+  margin:0 auto;
+  padding:80px 20px 65px;
+}
+.date{
+  color:var(--muted);
+  font-size:.9rem;
+  margin-bottom:10px;
+}
+h1{
+  font-size:clamp(2.5rem,7vw,5rem);
+  line-height:1;
+  margin:0 0 20px;
+  max-width:850px;
+}
+.hook{
+  font-size:clamp(1.4rem,3vw,2.2rem);
+  color:var(--accent);
+  max-width:760px;
+  font-weight:bold;
+  margin-top:30px;
+}
+.intro{
+  max-width:760px;
+  font-size:1.1rem;
+  color:var(--muted);
+  margin-top:25px;
+}
+main{
+  max-width:1000px;
+  margin:0 auto;
+  padding:0 20px 80px;
+}
+section{
+  padding:60px 0;
+  border-top:1px solid var(--border);
+}
+h2{
+  font-size:2rem;
+  margin-top:0;
+  margin-bottom:20px;
+}
+p{max-width:780px}
+.callout{
+  background:var(--panel);
+  border-left:4px solid var(--accent);
+  padding:20px;
+  margin:25px 0;
+  max-width:800px;
+  font-size:1.15rem;
+}
+.compare{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  margin:30px 0;
+}
+.card,.company{
+  background:var(--panel);
+  border:1px solid var(--border);
+  padding:20px;
+  border-radius:6px;
+}
+.card h3,.company strong{
+  color:var(--accent);
+}
+.company strong{
+  display:block;
+  margin-bottom:8px;
+}
+.company-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:30px;
+}
+.big-line{
+  font-size:clamp(1.8rem,4vw,3rem);
+  font-weight:bold;
+  max-width:850px;
+  line-height:1.2;
+  margin:35px 0;
+}
+.flow{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin:30px 0;
+  font-weight:bold;
+}
+.flow span{
+  background:var(--panel);
+  border:1px solid var(--border);
+  padding:12px 16px;
+  border-radius:4px;
+}
+.arrow{
+  color:var(--accent);
+  font-size:1.4rem;
+}
+.checklist{
+  max-width:800px;
+  padding-left:22px;
+}
+.checklist li{margin-bottom:12px}
+.final{
+  text-align:center;
+  padding:85px 20px;
+}
+.final p{margin-left:auto;margin-right:auto}
+.final h2{
+  font-size:clamp(2rem,6vw,4rem);
+  color:var(--accent);
+  line-height:1.1;
+  max-width:900px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.works{
+  font-size:.94rem;
+  color:#d8dbe2;
+}
+.works p{
+  max-width:900px;
+  margin-bottom:20px;
+  padding-left:28px;
+  text-indent:-28px;
+}
+footer{
+  border-top:1px solid var(--border);
+  padding:25px 20px;
+  text-align:center;
+  color:var(--muted);
+  font-size:.85rem;
+}
+@media(max-width:760px){
+  .compare,.company-grid{grid-template-columns:1fr}
+  header{padding-top:55px}
+  nav .nav-inner{gap:9px}
+  nav a{font-size:.82rem}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#buy">What Does Buy Mean?</a>
+    <a href="#fine-print">Fine Print</a>
+    <a href="#ownership">Ownership</a>
+    <a href="#payment">My Payment</a>
+    <a href="#shutdown">Shutdowns</a>
+    <a href="#other-side">Other Side</a>
+    <a href="#bigger">Bigger Than Gaming</a>
+    <a href="#change">What Should Change?</a>
+  </div>
+</nav>
+
+<header>
+  <div class="date">English Composition II • Multimodal Recast • November 23, 2026</div>
+  <h1>I Want to Own My Purchases</h1>
+  <div class="hook">If the button says “BUY,” what did I actually buy?</div>
+  <p class="intro">
+    I have been gaming since I was young, and I am a video game collector.
+    When I work for my money and use that money to buy something, I expect to own what I paid for.
+    But with digital games, the word “buy” does not always mean what most of us think it means.
+  </p>
+</header>
+
+<main>
+
+<section id="buy">
+  <h2>What Does “Buy” Mean?</h2>
+  <p>
+    The Federal Trade Commission has warned consumers that clicking a button that says “buy”
+    on digital media does not always mean permanent ownership. Sometimes the consumer receives
+    a license instead, and continued access can depend on an account, a platform, or licensing agreements.
+  </p>
+
+  <div class="compare">
+    <div class="card">
+      <h3>You See</h3>
+      <p><strong>BUY</strong></p>
+      <p>You pay money and expect that the product is now yours.</p>
+    </div>
+    <div class="card">
+      <h3>The Agreement May Say</h3>
+      <p><strong>LICENSED, NOT SOLD</strong></p>
+      <p>Your access may still depend on the company, account, or service.</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    If I press a button that says “buy,” I should not need a lawyer standing beside me
+    explaining why I did not really buy anything.
+  </div>
+</section>
+
+<section id="fine-print">
+  <h2>Read the Fine Print</h2>
+  <p>
+    This is not just something gamers made up. Major companies describe the relationship
+    in their own agreements.
+  </p>
+
+  <div class="company-grid">
+    <div class="company">
+      <strong>PlayStation</strong>
+      Store purchases provide a personal license, and the consumer does not own the product itself.
+    </div>
+    <div class="company">
+      <strong>Steam</strong>
+      Valve's Steam Subscriber Agreement says content and services are “licensed, not sold.”
+    </div>
+    <div class="company">
+      <strong>Nintendo</strong>
+      Nintendo's Switch 2 User Agreement describes its software as licensed rather than sold
+      and gives the user a revocable license.
+    </div>
+  </div>
+
+  <div class="big-line">My payment is permanent. Why should my ownership be temporary?</div>
+</section>
+
+<section id="ownership">
+  <h2>Owning a Game Is Not Owning Pokémon</h2>
+
+  <p>
+    Buying a Pokémon game does not mean I own Pokémon. I do not own Pikachu, Nintendo's
+    characters, trademarks, copyright, or the right to reproduce the game and sell it myself.
+  </p>
+
+  <p>
+    But owning somebody else's intellectual property and having meaningful rights over the copy
+    I paid for are not the same thing.
+  </p>
+
+  <div class="compare">
+    <div class="card">
+      <h3>Nintendo Owns</h3>
+      <p>Pokémon</p>
+      <p>Characters</p>
+      <p>Copyright</p>
+      <p>Trademarks</p>
+    </div>
+    <div class="card">
+      <h3>I Should Have Rights To</h3>
+      <p>My purchased copy</p>
+      <p>My ability to access it</p>
+      <p>My personal collection</p>
+      <p>Reasonable long-term use</p>
+    </div>
+  </div>
+
+  <div class="callout">
+    Protecting intellectual property should not mean consumers have almost no rights
+    over something they legitimately purchased.
+  </div>
+</section>
+
+<section id="payment">
+  <h2>My Payment Isn't Temporary</h2>
+
+  <p>
+    Games are more than files on a screen to me. My collection represents money I worked for,
+    years of my life, and memories of the games I played.
+  </p>
+
+  <p>
+    If I stop playing something for five years, ten years, or twenty years, I want to know
+    I can come back and still have the game I paid for.
+  </p>
+
+  <div class="big-line">Time should not erase a purchase.</div>
+
+  <p>
+    I want to grow older and still have my games. Maybe I want to show somebody younger than me
+    a game that meant something to me. Maybe I just feel nostalgic one day and want to play it again.
+  </p>
+
+  <p>I paid for it. I should be able to.</p>
+</section>
+
+<section id="shutdown">
+  <h2>What Happens When the Service Ends?</h2>
+
+  <p>
+    Some modern games depend on servers, authentication, downloads, or other company-controlled systems.
+    When those systems disappear, a product someone paid for can become partially or completely unusable.
+  </p>
+
+  <div class="flow">
+    <span>BUY GAME</span><span class="arrow">→</span><span>COMPANY SERVICE</span>
+    <span class="arrow">→</span><span>ACCESS</span>
+  </div>
+
+  <div class="flow">
+    <span>BUY GAME</span><span class="arrow">→</span><span>SERVICE CLOSED</span>
+    <span class="arrow">→</span><span>?</span>
+  </div>
+
+  <p>
+    The European “Stop Destroying Videogames” initiative brought this issue to the European Commission.
+    The Commission recognized the consumer concern while also acknowledging that companies cannot always
+    be expected to keep every server running forever.
+  </p>
+
+  <p>
+    That does not mean there are no other options. Depending on the game, preservation could mean
+    an offline mode, private servers, removing unnecessary online checks, or clearly warning consumers
+    before purchase that a game will stop functioning when support ends.
+  </p>
+</section>
+
+<section id="other-side">
+  <h2>I Understand the Other Side</h2>
+
+  <p>
+    Companies have legitimate rights too. They need to protect copyrighted material, prevent piracy
+    and cheating, maintain security, and operate online services.
+  </p>
+
+  <p>
+    I am not arguing that every server must stay online forever. I am not arguing that buying a game
+    gives me ownership of the company's copyright.
+  </p>
+
+  <div class="callout">
+    Company protections and consumer protections can exist at the same time.
+  </div>
+</section>
+
+<section id="bigger">
+  <h2>This Is Bigger Than Gaming</h2>
+
+  <p>
+    Gaming is where I notice the problem most, but digital ownership affects much more than games.
+  </p>
+
+  <div class="compare">
+    <div class="card">
+      <h3>Digital Things We Buy</h3>
+      <p>Books</p>
+      <p>Movies</p>
+      <p>Music</p>
+      <p>Art brushes</p>
+      <p>Fonts</p>
+    </div>
+    <div class="card">
+      <h3>And More</h3>
+      <p>Software</p>
+      <p>Website assets</p>
+      <p>Stickers</p>
+      <p>Plug-ins</p>
+      <p>Digital tools</p>
+    </div>
+  </div>
+
+  <div class="big-line">
+    Something should not become less worthy of ownership just because I cannot physically hold it.
+  </div>
+</section>
+
+<section id="change">
+  <h2>What Should Change?</h2>
+
+  <ul class="checklist">
+    <li>If something is temporary access, companies should clearly say so.</li>
+    <li>If something is advertised as a purchase, consumers should receive meaningful rights.</li>
+    <li>Consumers should have reasonable ways to appeal account mistakes that affect purchased libraries.</li>
+    <li>Companies should consider preservation when shutting down games and services.</li>
+    <li>Copyright protection and consumer ownership should be able to exist together.</li>
+  </ul>
+</section>
+
+<section class="final">
+  <p>I worked for my money.</p>
+  <p>I paid for my games.</p>
+  <p>I want something to show for it.</p>
+
+  <div class="big-line" style="margin-left:auto;margin-right:auto;">
+    I don't want my retreat rented back to me one month at a time.
+  </div>
+
+  <h2>IF IT SAYS BUY, OWNERSHIP SHOULD MEAN SOMETHING.</h2>
+</section>
+
+<section id="sources" class="works">
+  <h2>Works Cited</h2>
+
+  <p>
+    European Commission. “Stop Destroying Videogames - Commission's Reply to the European Citizens' Initiative.”
+    <em>European Citizens' Initiative</em>, 16 June 2026,
+    https://citizens-initiative.europa.eu/stop-destroying-videogames-commissions-reply-european-citizens-initiative_en.
+  </p>
+
+  <p>
+    Hebert, Amy. “Do You Really Own the Digital Items You Paid For?” <em>Consumer Advice</em>,
+    Federal Trade Commission, 17 Apr. 2024, https://consumer.ftc.gov/comment/200935.
+  </p>
+
+  <p>
+    Kariyawasam, Kanchana, and Royal Raj Subburaj. “Importance of the Doctrine of Digital Exhaustion
+    in Copyright Law.” <em>International Journal of Law and Information Technology</em>, vol. 33, 2025,
+    eaaf009, https://doi.org/10.1093/ijlit/eaaf009.
+  </p>
+
+  <p>
+    Nintendo of America. “Nintendo Switch 2: User Agreement.” <em>Nintendo Support</em>, Sept. 2026,
+    https://en-americas-support.nintendo.com/app/answers/detail/a_id/68586/.
+  </p>
+
+  <p>
+    Sony Interactive Entertainment. “PlayStation Terms of Service.” <em>PlayStation</em>, Apr. 2026,
+    https://www.playstation.com/en-us/legal/terms-of-service/.
+  </p>
+
+  <p>
+    U.S. Copyright Office. <em>Software-Enabled Consumer Products</em>. 15 Dec. 2016,
+    https://www.copyright.gov/policy/software/software-full-report.pdf.
+  </p>
+
+  <p>
+    Valve Corporation. “Steam Subscriber Agreement.” <em>Steam</em>, 10 Sept. 2026,
+    https://store.steampowered.com/subscriber_agreement/.
+  </p>
+
+  <p>
+    Zhu, Xiaohua, and Moonhee Cho. “Ownership vs Access: Consumers' Digital Ownership Perceptions
+    and Preferences.” <em>Aslib Journal of Information Management</em>, vol. 73, no. 6, 2021,
+    pp. 904–920, https://doi.org/10.1108/AJIM-11-2020-0373.
+  </p>
+</section>
+
+</main>
+
+<footer>
+  Samuel B. P. McAllister • English Composition II • Multimodal Recast
+</footer>
+
+</body>
+</html>
